@@ -10,7 +10,7 @@ Welcome to the Dynamic String Wiki!
 
 `bool string_copy_char_array( String *string, const char *text )`: Copies the text of `source` to `destination`. Returns a boolean indicating if the operation was successful or not.
 
-`String *string_substring( String *string, int beginIndex, int endIndex )`: Returns a new string that is a substring of this string.
+`String *string_substring( const String *string, int beginIndex, int endIndex )`: Returns a new string that is a substring of this string.
 
 `bool string_sprint( String *string, const char *format, ... )`: Composes a string according to the format. Returns a boolean indicating if the operation was successful or not.
 
@@ -30,7 +30,7 @@ Welcome to the Dynamic String Wiki!
 
 `int string_compare_by_locale( const String *string1, const String *string2 )`: Compare strings by locale, similar to `strcoll`.
 
-`char string_char_at( String *string, unsigned int index )`: Returns the char value at the specified `index`.
+`char string_char_at( const String *string, unsigned int index )`: Returns the char value at the specified `index`.
 
 `bool string_set_text( String *string, const char *char_array )`: Sets String text. Returns a boolean indicating if the operation was successful or not.
 
